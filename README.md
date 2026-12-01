@@ -58,9 +58,11 @@ Open pull requests awaiting maintainer review.
 
 - **[The Quintessential Gate](https://thequintessentialgate.vercel.app)** — a national
   study (303,444 U.S. nonprofits measured, 83% exposed to donor-impersonation fraud;
-  [published open-access with a DOI](https://doi.org/10.5281/zenodo.23853297)), a free
-  one-record fix, and **CLARA**, a Certificate-Transparency monitor that catches
-  look-alike charity domains.
+  [published open-access with a DOI](https://doi.org/10.5281/zenodo.23853297)) and a free
+  one-record fix.
+- **[CLARA](https://github.com/JeetuSK0808/clara)** — a passive Certificate-Transparency
+  monitor (open source, MIT) that flags look-alike domains impersonating charities while
+  sorting legitimate local chapters aside. Part of The Quintessential Gate.
 - **[Mathlas](https://mathlas.vercel.app)** — a library of 1,000+ Lean-checked
   mathematical counterexamples.
 
