@@ -22,6 +22,8 @@ Fixes that maintainers have reviewed and merged into their projects.
 | [Stedi/jsonata-rs](https://github.com/Stedi/jsonata-rs/pull/197) | — | Counted `$substring`'s start index in characters, not bytes, when no length is given. |
 | [Runware/runware-python](https://github.com/Runware/runware-python/pull/8) | — | Decoded streamed text incrementally so multi-byte characters split across chunks aren't corrupted. |
 | [FastJVM/coga](https://github.com/FastJVM/coga/pull/1236) | — | Gave recurring firings that share a period bucket their own period keys. |
+| [platformatic/kafka](https://github.com/platformatic/kafka/pull/549) | 433 | Wrote and read the message indexes in Confluent's Protobuf wire format, with a fallback for payloads in the old format. |
+| [cloudquery/plugin-sdk-python](https://github.com/cloudquery/plugin-sdk-python/pull/438) | — | Passed plain values to Arrow for list columns, so one non-empty list no longer fails the whole table sync. |
 
 **[teorth/optimizationproblems](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3AJeetuSK0808) — 13 merged PRs** (401 ★). Terence Tao's
 collaborative repository of open mathematical problems. My contributions are new and
@@ -44,10 +46,8 @@ Open pull requests awaiting maintainer review.
 | [dynotx/liminal-orm](https://github.com/dynotx/liminal-orm/pull/287) | 57 | #287 — fix apostrophes in dropdown names breaking generated files |
 | [laminlabs/lamindb](https://github.com/laminlabs/lamindb/pull/4116) | 434 | #4116 — find artifacts saved with the first-last content hash |
 | [laminlabs/lamindb-setup](https://github.com/laminlabs/lamindb-setup/pull/1449) | — | #1449 — hash full file content to match the S3 ETag |
-| [platformatic/kafka](https://github.com/platformatic/kafka/pull/549) | 433 | #549 — write/read Confluent Protobuf message indexes |
 | [dedalus-labs/hollywood](https://github.com/dedalus-labs/hollywood/pull/143) | 18 | #143 — group negated comparisons in the expression engine |
 | [AxiomMath/axiom-lean-engine](https://github.com/AxiomMath/axiom-lean-engine/pull/12) | 192 | #12 — don't treat the prime in names like `h'` as a char literal |
-| [cloudquery/plugin-sdk-python](https://github.com/cloudquery/plugin-sdk-python/pull/438) | — | #438 — pass plain values to Arrow for list columns |
 | [arthur-ai/arthur-common](https://github.com/arthur-ai/arthur-common/pull/280) | — | #280 — keep labels containing "value" intact when binding columns |
 | [oodle-ai/oodle-cli](https://github.com/oodle-ai/oodle-cli/pull/66) | — | #66 — keep the whole part of fractional day counts in relative times |
 | [blindpaylabs/blindpay-cli](https://github.com/blindpaylabs/blindpay-cli/pull/29) | — | #29 — round fees to whole cents and basis points |
