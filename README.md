@@ -26,9 +26,11 @@ Fixes that maintainers have reviewed and merged into their projects.
 | [cloudquery/plugin-sdk-python](https://github.com/cloudquery/plugin-sdk-python/pull/438) | — | Passed plain values to Arrow for list columns, so one non-empty list no longer fails the whole table sync. |
 | [nxtg-ai/forge-orchestrator](https://github.com/nxtg-ai/forge-orchestrator/pull/152) | 168 | Cut truncated quality-gate output on a character boundary, so a test runner's check marks can't crash the gates. Shipped in v1.8.5 with credit in the release notes. Also [#153](https://github.com/nxtg-ai/forge-orchestrator/pull/153), clippy fixes in the TUI tests. |
 | [charmbracelet/x](https://github.com/charmbracelet/x/pull/1070) | 341 | Converted LSP incremental-sync positions to byte offsets in powernap, so edits on lines with non-ASCII text land in the right place. |
+| [jsdelivr/globalping-probe](https://github.com/jsdelivr/globalping-probe/pull/442) | 223 | Computed MTR jitter the way mtr itself does, so the probe's jitter numbers match mtr's. |
 | [taosdata/driver-go](https://github.com/taosdata/driver-go/pull/378) | 99 | Kept float query parameters exact when TDengine's Go driver interpolates them into SQL. |
 | [orch8-io/engine](https://github.com/orch8-io/engine/pull/446) | 74 | Kept the local time when a `business_days_only` schedule skips a DST weekend. |
 | [dynotx/liminal-orm](https://github.com/dynotx/liminal-orm/pull/287) | 59 | Fixed apostrophes in dropdown names breaking the generated revision files. |
+| [healx/lig3dlens](https://github.com/healx/lig3dlens/pull/35) | 52 | Marked exactly one center per k-means cluster, the member nearest its centroid. |
 | [ing-systems/queue-file](https://github.com/ing-systems/queue-file/pull/26) | 37 | Wrote the shrunk file length to the header when clearing the queue. |
 | [8monkey-ai/hebo-gateway](https://github.com/8monkey-ai/hebo-gateway/pull/298) | 27 | Left cached tokens out of `input_tokens` on the Anthropic-style `/messages` endpoint, so prompt-cache usage isn't counted twice. |
 | [getyourguide/dataframe-expectations](https://github.com/getyourguide/dataframe-expectations/pull/132) | 13 | Matched substrings literally on pandas and Polars, so regex characters in an expected substring don't change the check. |
