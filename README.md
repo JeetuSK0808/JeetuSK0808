@@ -24,12 +24,22 @@ Fixes that maintainers have reviewed and merged into their projects.
 | [FastJVM/coga](https://github.com/FastJVM/coga/pull/1236) | — | Gave recurring firings that share a period bucket their own period keys. |
 | [platformatic/kafka](https://github.com/platformatic/kafka/pull/549) | 433 | Wrote and read the message indexes in Confluent's Protobuf wire format, with a fallback for payloads in the old format. |
 | [cloudquery/plugin-sdk-python](https://github.com/cloudquery/plugin-sdk-python/pull/438) | — | Passed plain values to Arrow for list columns, so one non-empty list no longer fails the whole table sync. |
+| [nxtg-ai/forge-orchestrator](https://github.com/nxtg-ai/forge-orchestrator/pull/152) | 168 | Cut truncated quality-gate output on a character boundary, so a test runner's check marks can't crash the gates. Shipped in v1.8.5 with credit in the release notes. Also [#153](https://github.com/nxtg-ai/forge-orchestrator/pull/153), clippy fixes in the TUI tests. |
+| [charmbracelet/x](https://github.com/charmbracelet/x/pull/1070) | 341 | Converted LSP incremental-sync positions to byte offsets in powernap, so edits on lines with non-ASCII text land in the right place. |
+| [taosdata/driver-go](https://github.com/taosdata/driver-go/pull/378) | 99 | Kept float query parameters exact when TDengine's Go driver interpolates them into SQL. |
+| [orch8-io/engine](https://github.com/orch8-io/engine/pull/446) | 74 | Kept the local time when a `business_days_only` schedule skips a DST weekend. |
+| [dynotx/liminal-orm](https://github.com/dynotx/liminal-orm/pull/287) | 59 | Fixed apostrophes in dropdown names breaking the generated revision files. |
+| [ing-systems/queue-file](https://github.com/ing-systems/queue-file/pull/26) | 37 | Wrote the shrunk file length to the header when clearing the queue. |
+| [8monkey-ai/hebo-gateway](https://github.com/8monkey-ai/hebo-gateway/pull/298) | 27 | Left cached tokens out of `input_tokens` on the Anthropic-style `/messages` endpoint, so prompt-cache usage isn't counted twice. |
+| [getyourguide/dataframe-expectations](https://github.com/getyourguide/dataframe-expectations/pull/132) | 13 | Matched substrings literally on pandas and Polars, so regex characters in an expected substring don't change the check. |
+| [Iterable/api-client](https://github.com/Iterable/api-client/pull/30) | — | Read zone-less date strings as UTC, so they don't shift with the local time zone. |
 
-**[teorth/optimizationproblems](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3AJeetuSK0808) — 13 merged PRs** (401 ★). Terence Tao's
+**[teorth/optimizationproblems](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3AJeetuSK0808) — 16 merged PRs** (401 ★). Terence Tao's
 collaborative repository of open mathematical problems. My contributions are new and
 consolidated results on **Ramsey multiplicity constants** (for K₄, K₅, K₆, with
 certified upper bounds) and **off-diagonal Ramsey numbers** R(3,k) — including a new
-lower bound R(3,37) ≥ 276 — plus a consistency checker for the repo's constants.
+lower bound R(3,37) ≥ 276 — plus a consistency checker for the repo's constants and
+independent exact replays of other contributors' new bounds.
 
 ## In review
 
@@ -43,11 +53,9 @@ Open pull requests awaiting maintainer review.
 | [mintlify/components](https://github.com/mintlify/components/pull/271) | 116 | #271 — keep indentation when copying highlighted code |
 | [Qovery/qovery-cli](https://github.com/Qovery/qovery-cli/pull/815) | 85 | #815 — quote env values so Heroku-style imports round-trip |
 | [CodSpeedHQ/codspeed-rust](https://github.com/CodSpeedHQ/codspeed-rust/pull/214) | 76 | #214 — divide walltime round-times as floats to keep sub-nanosecond precision |
-| [dynotx/liminal-orm](https://github.com/dynotx/liminal-orm/pull/287) | 57 | #287 — fix apostrophes in dropdown names breaking generated files |
 | [laminlabs/lamindb](https://github.com/laminlabs/lamindb/pull/4116) | 434 | #4116 — find artifacts saved with the first-last content hash |
 | [laminlabs/lamindb-setup](https://github.com/laminlabs/lamindb-setup/pull/1449) | — | #1449 — hash full file content to match the S3 ETag |
 | [dedalus-labs/hollywood](https://github.com/dedalus-labs/hollywood/pull/143) | 18 | #143 — group negated comparisons in the expression engine |
-| [AxiomMath/axiom-lean-engine](https://github.com/AxiomMath/axiom-lean-engine/pull/12) | 192 | #12 — don't treat the prime in names like `h'` as a char literal |
 | [arthur-ai/arthur-common](https://github.com/arthur-ai/arthur-common/pull/280) | — | #280 — keep labels containing "value" intact when binding columns |
 | [oodle-ai/oodle-cli](https://github.com/oodle-ai/oodle-cli/pull/66) | — | #66 — keep the whole part of fractional day counts in relative times |
 | [blindpaylabs/blindpay-cli](https://github.com/blindpaylabs/blindpay-cli/pull/29) | — | #29 — round fees to whole cents and basis points |
