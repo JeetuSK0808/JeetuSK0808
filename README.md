@@ -55,6 +55,7 @@ Open pull requests awaiting maintainer review.
 | [mintlify/components](https://github.com/mintlify/components/pull/271) | 116 | #271 — keep indentation when copying highlighted code |
 | [Qovery/qovery-cli](https://github.com/Qovery/qovery-cli/pull/815) | 85 | #815 — quote env values so Heroku-style imports round-trip |
 | [CodSpeedHQ/codspeed-rust](https://github.com/CodSpeedHQ/codspeed-rust/pull/214) | 76 | #214 — divide walltime round-times as floats to keep sub-nanosecond precision |
+| [linedesk/linedesk](https://github.com/linedesk/linedesk/pull/304) | 40 | #304 — give the real closing time for businesses open past midnight or 24 hours |
 | [laminlabs/lamindb](https://github.com/laminlabs/lamindb/pull/4116) | 434 | #4116 — find artifacts saved with the first-last content hash |
 | [laminlabs/lamindb-setup](https://github.com/laminlabs/lamindb-setup/pull/1449) | — | #1449 — hash full file content to match the S3 ETag |
 | [dedalus-labs/hollywood](https://github.com/dedalus-labs/hollywood/pull/143) | 18 | #143 — group negated comparisons in the expression engine |
