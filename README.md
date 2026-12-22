@@ -1,9 +1,7 @@
 # Jeetu SK
 
 Student researcher and open-source contributor, working across formal methods, ML
-infrastructure, data tooling, and developer tools. I founded
-[The Quintessential Gate](https://thequintessentialgate.vercel.app), a nonprofit that
-measures — and helps fix — email-spoofing risk for charities.
+infrastructure, data tooling, and developer tools.
 
 Most of what I do shows up as pull requests to other people's projects. Here is the
 real record, with status.
@@ -24,7 +22,7 @@ Fixes that maintainers have reviewed and merged into their projects.
 | [FastJVM/coga](https://github.com/FastJVM/coga/pull/1236) | — | Gave recurring firings that share a period bucket their own period keys. |
 | [platformatic/kafka](https://github.com/platformatic/kafka/pull/549) | 433 | Wrote and read the message indexes in Confluent's Protobuf wire format, with a fallback for payloads in the old format. |
 | [cloudquery/plugin-sdk-python](https://github.com/cloudquery/plugin-sdk-python/pull/438) | — | Passed plain values to Arrow for list columns, so one non-empty list no longer fails the whole table sync. |
-| [nxtg-ai/forge-orchestrator](https://github.com/nxtg-ai/forge-orchestrator/pull/152) | 168 | Cut truncated quality-gate output on a character boundary, so a test runner's check marks can't crash the gates. Shipped in v1.8.5 with credit in the release notes. Also [#153](https://github.com/nxtg-ai/forge-orchestrator/pull/153), clippy fixes in the TUI tests. |
+| [nxtg-ai/forge-orchestrator](https://github.com/nxtg-ai/forge-orchestrator/pull/152) | 168 | Cut truncated quality-gate output on a character boundary, so a test runner's check marks can't crash the gates. Shipped in v1.8.5 with credit in the release notes. Plus [#153](https://github.com/nxtg-ai/forge-orchestrator/pull/153), [#157](https://github.com/nxtg-ai/forge-orchestrator/pull/157) and [#158](https://github.com/nxtg-ai/forge-orchestrator/pull/158), clippy cleanups across the TUI and CLI tests. |
 | [charmbracelet/x](https://github.com/charmbracelet/x/pull/1070) | 341 | Converted LSP incremental-sync positions to byte offsets in powernap, so edits on lines with non-ASCII text land in the right place. |
 | [jsdelivr/globalping-probe](https://github.com/jsdelivr/globalping-probe/pull/442) | 223 | Computed MTR jitter the way mtr itself does, so the probe's jitter numbers match mtr's. |
 | [taosdata/driver-go](https://github.com/taosdata/driver-go/pull/378) | 99 | Kept float query parameters exact when TDengine's Go driver interpolates them into SQL. |
@@ -35,6 +33,9 @@ Fixes that maintainers have reviewed and merged into their projects.
 | [8monkey-ai/hebo-gateway](https://github.com/8monkey-ai/hebo-gateway/pull/298) | 27 | Left cached tokens out of `input_tokens` on the Anthropic-style `/messages` endpoint, so prompt-cache usage isn't counted twice. |
 | [getyourguide/dataframe-expectations](https://github.com/getyourguide/dataframe-expectations/pull/132) | 13 | Matched substrings literally on pandas and Polars, so regex characters in an expected substring don't change the check. |
 | [Iterable/api-client](https://github.com/Iterable/api-client/pull/30) | — | Read zone-less date strings as UTC, so they don't shift with the local time zone. |
+| [finmars-platform/finmars-core](https://github.com/finmars-platform/finmars-core/pull/206) | — | Used QuantLib's ActualActual (ISDA) for ACT/ACT ISDA accruals and coupons, with correct leap-year handling. |
+| [VoidenHQ/voiden](https://github.com/VoidenHQ/voiden/pull/682) | — | Stripped only matching quotes from `.env` values, so an unmatched quote in a value is preserved. |
+| [raws-labs/srig-python](https://github.com/raws-labs/srig-python/pull/2) | — | Kept bytes past the requested count in the serial read buffer, and ([#3](https://github.com/raws-labs/srig-python/pull/3)) decoded UTF-8 across serial-data frames. |
 
 **[teorth/optimizationproblems](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3AJeetuSK0808) — 16 merged PRs** (401 ★). Terence Tao's
 collaborative repository of open mathematical problems. My contributions are new and
@@ -67,13 +68,9 @@ Open pull requests awaiting maintainer review.
 
 ## A few things I've built
 
-- **[The Quintessential Gate](https://thequintessentialgate.vercel.app)** — a national
-  study (303,444 U.S. nonprofits measured, 83% exposed to donor-impersonation fraud;
-  [published open-access with a DOI](https://doi.org/10.5281/zenodo.23853297)) and a free
-  one-record fix.
 - **[CLARA](https://github.com/JeetuSK0808/clara)** — a passive Certificate-Transparency
   monitor (open source, MIT) that flags look-alike domains impersonating charities while
-  sorting legitimate local chapters aside. Part of The Quintessential Gate.
+  sorting legitimate local chapters aside.
 - **[Mathlas](https://mathlas.vercel.app)** — a library of 1,000+ Lean-checked
   mathematical counterexamples.
 
