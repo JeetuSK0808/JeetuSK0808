@@ -36,6 +36,8 @@ Fixes that maintainers have reviewed and merged into their projects.
 | [finmars-platform/finmars-core](https://github.com/finmars-platform/finmars-core/pull/206) | — | Used QuantLib's ActualActual (ISDA) for ACT/ACT ISDA accruals and coupons, with correct leap-year handling. |
 | [VoidenHQ/voiden](https://github.com/VoidenHQ/voiden/pull/682) | — | Stripped only matching quotes from `.env` values, so an unmatched quote in a value is preserved. |
 | [raws-labs/srig-python](https://github.com/raws-labs/srig-python/pull/2) | — | Kept bytes past the requested count in the serial read buffer, and ([#3](https://github.com/raws-labs/srig-python/pull/3)) decoded UTF-8 across serial-data frames. |
+| [ix-infrastructure/Ix](https://github.com/ix-infrastructure/Ix/pull/1239) | 1.4k | Anchored CLI ignore patterns that contain a path separator before their last segment, so they no longer match paths too broadly. |
+| [RailtownAI/railtracks](https://github.com/RailtownAI/railtracks/pull/1942) | 238 | Inlined local `$defs` references in a tool's JSON schema, so nested Pydantic models reach the tool schema the model sees. |
 
 **[teorth/optimizationproblems](https://github.com/teorth/optimizationproblems/pulls?q=is%3Apr+author%3AJeetuSK0808) — 16 merged PRs** (401 ★). Terence Tao's
 collaborative repository of open mathematical problems. My contributions are new and
